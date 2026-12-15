@@ -4,6 +4,12 @@ class Swarmtop < Formula
   version "0.1.0"
   license any_of: ["MIT", "Apache-2.0"]
 
+  on_macos do
+    depends_on arch: :arm64
+    url "https://github.com/jafreck/swarmtop/releases/download/v0.1.0/swarmtop-aarch64-apple-darwin.tar.xz"
+    sha256 "5e60a90bd0cfcfdb603ad0801aaa3d0ad224127b7c7585fd828271ef70e9bbd5"
+  end
+
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/jafreck/swarmtop/releases/download/v0.1.0/swarmtop-x86_64-unknown-linux-gnu.tar.xz"
